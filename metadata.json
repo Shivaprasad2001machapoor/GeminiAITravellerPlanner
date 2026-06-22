@@ -1,0 +1,6 @@
+{
+  "name": "AI Travel Planner",
+  "description": "An interactive full-stack travel planner that generates customized itineraries, budgets, and climate packing checklists using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
